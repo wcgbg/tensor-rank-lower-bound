@@ -1,0 +1,12 @@
+problem,p,m,q,n,ub_prev,ub_prev_ref,ub,witness,found_by,discussion
+truncated,2,1,2,9,27,"Cenk-Ozbudak 2011, Table 2 (M-hat)",25,witnesses/gf2_T9_r25.txt,gvrpc-fuzz (SLIME),https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,2,1,2,10,31,"Cenk-Ozbudak 2011, Table 2 (M-hat)",30,witnesses/gf2_T10_r30.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,2,1,2,11,36,"Cenk-Ozbudak 2011, Table 2 (M-hat)",34,witnesses/gf2_T11_r34.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,2,1,2,12,,,38,witnesses/gf2_T12_r38_pallav0107.txt,pallav0107,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,3,1,3,6,14,"Cenk-Ozbudak 2011, Table 2 (M-hat)",13,witnesses/f3_T6_r13.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,3,1,3,7,18,"Cenk-Ozbudak 2011, Table 2 (M-hat)",17,witnesses/f3_T7_r17.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,3,1,3,8,22,"Cenk-Ozbudak 2011, Table 2 (M-hat)",19,witnesses/f3_T8_r19.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,3,1,3,9,27,"Cenk-Ozbudak 2011, Table 2 (M-hat)",23,witnesses/f3_T9_r23.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+truncated,3,1,3,10,31,"Cenk-Ozbudak 2011, Table 2 (M-hat)",27,witnesses/f3_T10_r27.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+cyclic,3,1,3,9,27,cyclic CRT (per-factor blocks); Cenk-Ozbudak 2011,23,witnesses/f3_C9_r23.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
+negacyclic,3,1,3,9,27,negacyclic CRT (per-factor blocks); Cenk-Ozbudak 2011,23,witnesses/f3_N9_r23.txt,SLIME,https://github.com/wcgbg/tensor-rank-lower-bound/issues/2
