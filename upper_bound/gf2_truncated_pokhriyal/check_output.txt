@@ -1,0 +1,12 @@
+$ python3 check_truncated.py t13_rank42.txt 13
+OK: rank 42 scheme computes a*b mod x^13 over GF(2)
+$ python3 check_truncated.py t14_rank47.txt 14
+OK: rank 47 scheme computes a*b mod x^14 over GF(2)
+$ python3 check_truncated.py t22_rank83.txt 22
+OK: rank 83 scheme computes a*b mod x^22 over GF(2)
+$ python3 check_truncated.py t25_rank98.txt 25
+OK: rank 98 scheme computes a*b mod x^25 over GF(2)
+$ python3 check_truncated.py t28_rank113.txt 28
+OK: rank 113 scheme computes a*b mod x^28 over GF(2)
+$ python3 check_truncated.py t29_rank118.txt 29
+OK: rank 118 scheme computes a*b mod x^29 over GF(2)
