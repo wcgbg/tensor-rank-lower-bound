@@ -1,6 +1,6 @@
-# GF(2) truncated-product schemes from KARMA Research (karma012382)
+# GF(2) truncated-product schemes from KARMA Research (Kangsu Kim, karma012382)
 
-Four bilinear schemes for the truncated product modulo x^N over GF(2), from the KΛRMA Research release v1.3.3 of finite-field-tensor-decompositions-v1 (https://github.com/karma012382/finite-field-tensor-decompositions-v1, tag v1.3.3). The schemes were found and verified by KARMA Research; this PR adds them here with their attribution, at karma012382's request in issue #2.
+Four bilinear schemes for the truncated product modulo x^N over GF(2), from the KΛRMA Research release v1.3.3 of finite-field-tensor-decompositions-v1 (https://github.com/karma012382/finite-field-tensor-decompositions-v1, tag v1.3.3). The schemes were found and verified by Kangsu Kim (KΛRMA Research, karma012382); this PR adds them here with their attribution, at karma012382's request in issue #2.
 
 | file | N | rank |
 |---|---|---|
