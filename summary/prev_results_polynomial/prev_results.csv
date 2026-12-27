@@ -337,9 +337,9 @@ truncated,2,1,2,5,11,"Covanov 2019 (exhaustive, exact)",11,"Cenk-Ozbudak 2011, T
 truncated,2,1,2,6,12,AGW 1991 / Blaser 2005 (not minimal -> >=2n),14,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
 truncated,2,1,2,7,14,AGW 1991 / Blaser 2005 (not minimal -> >=2n),18,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
 truncated,2,1,2,8,16,AGW 1991 / Blaser 2005 (not minimal -> >=2n),22,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
-truncated,2,1,2,9,18,AGW 1991 / Blaser 2005 (not minimal -> >=2n),27,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
-truncated,2,1,2,10,20,AGW 1991 / Blaser 2005 (not minimal -> >=2n),31,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
-truncated,2,1,2,11,22,AGW 1991 / Blaser 2005 (not minimal -> >=2n),36,"Cenk-Ozbudak 2011, Table 2 (M-hat)"
+truncated,2,1,2,9,18,AGW 1991 / Blaser 2005 (not minimal -> >=2n),25,"upper_bound/gf2_truncated (t9_rank25.txt, exact F2 check); pallav0107 (manifest, 2 Dec; preprint https://pallav0107.github.io/papers/truncated-products/ and arXiv https://arxiv.org/abs/2612.34217) and SLIME (issue 2 comment 7565629639)"
+truncated,2,1,2,10,20,AGW 1991 / Blaser 2005 (not minimal -> >=2n),30,"upper_bound/gf2_truncated (t10_rank30.txt, Lean-checked); pallav0107 (preprint https://pallav0107.github.io/papers/truncated-products/ and arXiv https://arxiv.org/abs/2612.34217) and SLIME"
+truncated,2,1,2,11,22,AGW 1991 / Blaser 2005 (not minimal -> >=2n),34,"upper_bound/gf2_truncated (t11_rank34.txt, Lean-checked); SLIME"
 truncated,3,1,3,1,1,trivial,1,trivial
 truncated,3,1,3,2,3,"Winograd 1976, Cor. 1 / Alder-Strassen",3,M-hat(n)<=M_q(n); Toom 1963 / interpolation
 truncated,3,1,3,3,5,"Winograd 1976, Cor. 1 / Alder-Strassen",5,"AGW 1991 / Blaser 2005 (minimal, q>=2n-4)"
