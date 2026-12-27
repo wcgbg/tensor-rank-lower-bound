@@ -1,0 +1,4 @@
+OK: rank 56 scheme computes a*b mod x^16 over GF(2)
+OK: rank 69 scheme computes a*b mod x^19 over GF(2)
+OK: rank 74 scheme computes a*b mod x^20 over GF(2)
+OK: rank 79 scheme computes a*b mod x^21 over GF(2)
