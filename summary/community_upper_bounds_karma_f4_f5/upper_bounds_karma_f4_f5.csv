@@ -1,0 +1,13 @@
+problem,q,n,prev_lb,prev_ub,new_ub,delta,basis_poly_or_ring,notes
+truncated,4,6,12,14,13,1,x^6,Symmetric truncated product
+truncated,4,7,14,17,16,1,x^7,Symmetric truncated product
+truncated,4,8,16,20,19,1,x^8,Symmetric truncated product
+truncated,4,9,18,23,22,1,x^9,Symmetric truncated product
+truncated,4,10,20,27,25,2,x^10,Symmetric truncated product
+truncated,4,11,22,30,28,2,x^11,Symmetric truncated product
+extfield,5,7,15,17,16,1,x^7+x+1,First lex modulus. Randriambololona (2012) Prop. 4.3(b). 0 unequal input pairs
+extfield,5,8,17,20,19,1,x^8+2,First lex modulus. Randriambololona (2012) Prop. 4.3(b). 0 unequal input pairs
+extfield,5,9,19,23,22,1,x^9+x^2+2x+3,First lex modulus. Randriambololona (2012) Prop. 4.3(b). 0 unequal input pairs
+extfield,5,10,21,26,25,1,x^10+x^2+x+3,First lex modulus. Randriambololona (2012) Prop. 4.3(b). 22 unequal input pairs
+cyclic,4,8,16,20,19,1,x^8-1,Derived by x -> x+1 from the truncated product
+negacyclic,4,8,16,20,19,1,x^8+1,Same ring and terms as cyclic in characteristic two
